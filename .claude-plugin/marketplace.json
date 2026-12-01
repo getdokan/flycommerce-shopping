@@ -1,0 +1,16 @@
+{
+  "name": "flycommerce",
+  "owner": {
+    "name": "FlyCommerce"
+  },
+  "metadata": {
+    "description": "Official FlyCommerce plugins for AI agents."
+  },
+  "plugins": [
+    {
+      "name": "flycommerce-shopping",
+      "source": "./",
+      "description": "The official agent skill for shopping FlyCommerce stores: find products, answer policy questions and prepare a cart the customer checks out on the store."
+    }
+  ]
+}

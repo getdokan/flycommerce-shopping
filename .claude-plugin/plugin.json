@@ -1,0 +1,16 @@
+{
+  "name": "flycommerce-shopping",
+  "version": "0.1.0",
+  "description": "The official agent skill for shopping FlyCommerce stores: find products, answer policy questions and prepare a cart the customer checks out on the store.",
+  "author": {
+    "name": "FlyCommerce"
+  },
+  "homepage": "https://github.com/getdokan/flycommerce-shopping",
+  "repository": "https://github.com/getdokan/flycommerce-shopping",
+  "keywords": [
+    "shopping",
+    "ecommerce",
+    "mcp",
+    "flycommerce"
+  ]
+}
